@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- METADADOS: Informações importantes para o navegador -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro Sustentável - Cassiano Costanaro</title>
+    
+    <!-- CONEXÃO COM O CSS: Aqui ligamos o estilo ao HTML -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CABEÇALHO: Menu de navegação no topo -->
+    <header class="cabecalho">
+        <div class="logo">🌱 Futuro Sustentável</div>
+        <nav class="menu">
+            <!-- Links que levam para cada seção do site -->
+            <a href="#inicio" class="menu-link">Início</a>
+            <a href="#desafios" class="menu-link">Desafios</a>
+            <a href="#economia-circular" class="menu-link">Economia Circular</a>
+            <a href="#agricultura" class="menu-link">Agricultura</a>
+            <a href="#solucoes" class="menu-link">Soluções</a>
+            <a href="#conclusao" class="menu-link">Conclusão</a>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL: Aqui vão todas as seções -->
+    <main>
+        <!-- SLIDE 1: Introdução -->
+        <section id="inicio" class="slide">
+            <div class="conteudo-slide">
+                <h1 class="titulo-principal">Futuro Sustentável:</h1>
+                <h2 class="subtitulo">O Equilíbrio entre Produção e Meio Ambiente</h2>
+                <p class="texto">Desafios e Soluções para uma Economia Regenerativa</p>
+                <div class="autor-info">
+                    <p class="autor">Cassiano A. Costanaro</p>
+                    <p class="turma">N°9 • 2°C</p>
+                </div>
+                <!-- BOTÃO INTERATIVO: Vai ter efeito JavaScript -->
+                <button id="botao-explorar" class="botao">Explorar Tópicos →</button>
+            </div>
+        </section>
+
+        <!-- SLIDE 2: Desafios Atuais -->
+        <section id="desafios" class="slide">
+            <div class="conteudo-slide">
+                <h2 class="titulo-secao">🌍 Desafios Atuais</h2>
+                <div class="lista-pontos">
+                    <!-- Cada item é um bullet point baseado no slide -->
+                    <div class="ponto">
+                        <span class="icone-ponto">⚠️</span>
+                        <p>Produção em massa e esgotamento de recursos naturais</p>
+                    </div>
+                    <div class="ponto">
+                        <span class="icone-ponto">🏭</span>
+                        <p>Poluição industrial e emissão de CO₂</p>
+                    </div>
+                    <div class="ponto">
+                        <span class="icone-ponto">🌡️</span>
+                        <p>Aquecimento global e mudanças climáticas</p>
+                    </div>
+                    <div class="ponto">
+                        <span class="icone-ponto">🔄</span>
+                        <p>Necessidade de uma economia regenerativa</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 3: Economia Circular -->
+        <section id="economia-circular" class="slide">
+            <div class="conteudo-slide">
+                <h2 class="titulo-secao">🔄 Economia Circular</h2>
+                
+                <!-- Card principal com o conceito -->
+                <div class="card-destaque" onclick="mostrarInfoEconomia()">
+                    <h3>Eliminar o conceito de "lixo"</h3>
+                    <p class="conceito">O resíduo de uma indústria vira matéria-prima de outra.</p>
+                    
+                    <!-- DADO IMPORTANTE: aparece ao clicar -->
+                    <div id="info-reciclagem" class="info-oculta">
+                        <span class="dado-importante">95%</span>
+                        <p>A reciclagem de alumínio no Brasil economiza 95% de energia em comparação à produção de alumínio primário</p>
+                    </div>
+                    
+                    <button class="botao-info" onclick="mostrarInfoEconomia(event)">
+                        Clique para ver dado importante
+                    </button>
+                </div>
+
+                <!-- Cards secundários -->
+                <div class="cards-container">
+                    <div class="card-pequeno">
+                        <span class="emoji-card">♻️</span>
+                        <h4>Reduzir</h4>
+                        <p>Menos consumo de recursos naturais</p>
+                    </div>
+                    <div class="card-pequeno">
+                        <span class="emoji-card">🔄</span>
+                        <h4>Reutilizar</h4>
+                        <p>Produtos com maior vida útil</p>
+                    </div>
+                    <div class="card-pequeno">
+                        <span class="emoji-card">⚡</span>
+                        <h4>Reciclar</h4>
+                        <p>Economia de energia no processo</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 4: Agricultura de Baixo Carbono -->
+        <section id="agricultura" class="slide">
+            <div class="conteudo-slide">
+                <h2 class="titulo-secao">🌱 Agricultura de Baixo Carbono</h2>
+                
+                <div class="card-conceito">
+                    <p class="definicao">Produzir alimentos enquanto recuperamos o ecossistema.</p>
+                </div>
+
+                <!-- Técnicas em cards interativos -->
+                <div class="tecnicas-container">
+                    <!-- Técnica 1 -->
+                    <div class="tecnica-card" onclick="destacarTecnica(this)">
+                        <span class="numero-tecnica">1</span>
+                        <h3>Plantio Direto</h3>
+                        <p class="descricao-tecnica">Não revira a terra, preservando a estrutura do solo e os microrganismos.</p>
+                        <span class="dica-clique">👆 Clique para destacar</span>
+                    </div>
+
+                    <!-- Técnica 2 -->
+                    <div class="tecnica-card" onclick="destacarTecnica(this)">
+                        <span class="numero-tecnica">2</span>
+                        <h3>ILPF</h3>
+                        <p class="descricao-tecnica">Integração Lavoura-Pecuária-Floresta</p>
+                        <span class="dica-clique">👆 Clique para destacar</span>
+                    </div>
+                </div>
+
+                <!-- Resultado -->
+                <div class="resultado-card">
+                    <span class="icone-resultado">🌿</span>
+                    <p><strong>Resultado:</strong> Menos desmatamento e mais carbono estocado no solo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 5: Soluções Propostas -->
+        <section id="solucoes" class="slide">
+            <div class="conteudo-slide">
+                <h2 class="titulo-secao">💡 Soluções para o Futuro</h2>
+                
+                <div class="solucoes-grid">
+                    <!-- Solução 1 -->
+                    <div class="solucao-item" onclick="ativarSolucao(this)">
+                        <div class="solucao-header">
+                            <span class="solucao-icone">🏭</span>
+                            <h3>Indústria Regenerativa</h3>
+                        </div>
+                        <p class="solucao-descricao">Implementar economia circular em todos os processos produtivos</p>
+                        <div class="solvedetail" style="display: none;">
+                            ✓ Redução de resíduos<br>
+                            ✓ Eficiência energética<br>
+                            ✓ Fonte de renda com reciclagem
+                        </div>
+                    </div>
+
+                    <!-- Solução 2 -->
+                    <div class="solucao-item" onclick="ativarSolucao(this)">
+                        <div class="solucao-header">
+                            <span class="solucao-icone">🌾</span>
+                            <h3>Agricultura Regenerativa</h3>
+                        </div>
+                        <p class="solucao-descricao">Expandir técnicas de baixo carbono como Plantio Direto e ILPF</p>
+                        <div class="solvedetail" style="display: none;">
+                            ✓ Solo mais saudável<br>
+                            ✓ Menos emissões<br>
+                            ✓ Mais produtividade
+                        </div>
+                    </div>
+
+                    <!-- Solução 3 -->
+                    <div class="solucao-item" onclick="ativarSolucao(this)">
+                        <div class="solucao-header">
+                            <span class="solucao-icone">⚡</span>
+                            <h3>Energia Limpa</h3>
+                        </div>
+                        <p class="solucao-descricao">Transição para fontes renováveis na produção</p>
+                        <div class="solvedetail" style="display: none;">
+                            ✓ Energia solar e eólica<br>
+                            ✓ Redução de CO₂<br>
+                            ✓ Sustentabilidade
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 6: Conclusão e Agradecimento -->
+        <section id="conclusao" class="slide">
+            <div class="conteudo-slide">
+                <h2 class="titulo-secao">🎯 Conclusão</h2>
+                
+                <div class="mensagem-final">
+                    <p class="texto-destaque">O equilíbrio entre produção e meio ambiente é possível!</p>
+                    <p class="texto-conclusao">Através da economia circular e agricultura de baixo carbono, podemos construir um futuro mais sustentável.</p>
+                </div>
+
+                <!-- ÁREA INTERATIVA: Botão que mostra agradecimento -->
+                <div class="agradecimento-container">
+                    <div id="mensagem-agradecimento" class="mensagem-oculta">
+                        🌟 Muito Obrigado! 🌟
+                        <p>Cassiano A. Costanaro - N°9 - 2°C</p>
+                    </div>
+                    
+                    <button onclick="mostrarAgradecimento()" class="botao botao-final">
+                        Clique para ver agradecimento
+                    </button>
+                </div>
+
+                <!-- Citação de encerramento -->
+                <div class="citacao-final">
+                    <p>"Produzir sem destruir: o caminho para um futuro regenerativo."</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <p>Trabalho Escolar - 2°C Ensino Médio</p>
+        <p>Cassiano A. Costanaro • N°9</p>
+        <p>🌱 Futuro Sustentável: O Equilíbrio entre Produção e Meio Ambiente</p>
+    </footer>
+
+    <!-- CONEXÃO COM O JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
+</html>
